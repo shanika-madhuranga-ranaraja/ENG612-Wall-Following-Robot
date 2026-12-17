@@ -37,11 +37,3 @@ designed to maintain a 0.30 m distance from the left wall.
 - `/odom` for odometry
 - `/cmd_vel` for velocity commands
 
-## Team
-
-- Shanika Madhuranga Ranaraja
-- Lakmal Sagara
-
-## Acknowledgements
-
-Thanks to Amirmehdi Yazdani and Krishna for their guidance.
